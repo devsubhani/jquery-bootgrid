@@ -10,3 +10,4 @@ node_modules
 src/jquery.bootgrid.css
 src/jquery.bootgrid.css.map
 src/jquery.bootgrid.min.css
+config.bat
